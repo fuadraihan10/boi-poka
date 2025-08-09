@@ -5,12 +5,27 @@ import {
   createBrowserRouter,
   RouterProvider,
 } from "react-router-dom";
+import Root from './components/Root/root.jsx';
+import ErrorPage from './components/ErrorPage/errorPage.jsx';
+import Home from './components/Home/home.jsx';
+import Dashboard from './components/Dashboard/dashboard.jsx';
 
 
 const router = createBrowserRouter([
   {
     path: "/", 
-    element: <div>Hello world!</div>,
+    element: <Root></Root>,
+    errorElement: <ErrorPage></ErrorPage>,
+    children: [
+      {
+        path: "/",
+        element: <Home></Home>,
+      },
+      {
+        path: "/Dashboard",
+        element: <Dashboard></Dashboard>,
+      }
+    ]
   },
 ]);
 
