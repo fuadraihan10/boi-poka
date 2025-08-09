@@ -10,7 +10,7 @@ import ErrorPage from './components/ErrorPage/errorPage.jsx';
 import Home from './components/Home/home.jsx';
 import Dashboard from './components/Dashboard/dashboard.jsx';
 import Bookdetails from './components/bookdetails/bookdetails.jsx';
-
+import SelectedBooks from './components/SelectedBooks/SelectedBooks.jsx';
 
 const router = createBrowserRouter([
   {
@@ -26,6 +26,10 @@ const router = createBrowserRouter([
         path: "books/:bookId",
         element: <Bookdetails></Bookdetails>,
         loader: () => fetch(`../../../public/data/booksData.json`),
+      },
+      {
+        path: "/selected-books",
+        element: <SelectedBooks />,
       },
       {
         path: "/Dashboard",

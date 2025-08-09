@@ -6,7 +6,14 @@ export default function Navbar() {
 
     const links = <>
         <li><NavLink to="/">Home</NavLink></li>
-        <li><NavLink to="/item3">Item 3</NavLink></li>
+        <li>
+            <NavLink to="/selected-books" className={({ isActive }) => 
+                isActive ? "font-medium" : ""
+            }>
+                My Books
+            </NavLink>
+        </li>
+        <li><NavLink to="/Dashboard">Dashboard</NavLink></li>
     </>
 
   return (
@@ -30,7 +37,7 @@ export default function Navbar() {
             </ul>
         </div>
         <div className="navbar-end">
-            <a className="btn">Button</a>
+            <a className="btn">BOi poka</a>
         </div>
     </nav>
   );
