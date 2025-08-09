@@ -5,10 +5,11 @@ import {
   createBrowserRouter,
   RouterProvider,
 } from "react-router-dom";
-import Root from './components/Root/root.jsx';
+import Root from './components/root/root.jsx';
 import ErrorPage from './components/ErrorPage/errorPage.jsx';
 import Home from './components/Home/home.jsx';
 import Dashboard from './components/Dashboard/dashboard.jsx';
+import Bookdetails from './components/bookdetails/bookdetails.jsx';
 
 
 const router = createBrowserRouter([
@@ -20,6 +21,10 @@ const router = createBrowserRouter([
       {
         path: "/",
         element: <Home></Home>,
+      },
+      {
+        path: "books/:bookId",
+        element: <Bookdetails></Bookdetails>
       },
       {
         path: "/Dashboard",
