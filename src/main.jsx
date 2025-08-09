@@ -24,7 +24,8 @@ const router = createBrowserRouter([
       },
       {
         path: "books/:bookId",
-        element: <Bookdetails></Bookdetails>
+        element: <Bookdetails></Bookdetails>,
+        loader: () => fetch(`../../../public/data/booksData.json`),
       },
       {
         path: "/Dashboard",
